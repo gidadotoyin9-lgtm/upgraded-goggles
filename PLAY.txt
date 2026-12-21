@@ -1,12 +1,8 @@
-WINDOWS REPOSITORY EDITION    /    Start with Play.cmd to assemble Combata.pck.
 COMBATA    /    CITY RUN  2
 Godot 4.8 stable • native x86-64 • single player
 
 FIRST DRIVE
-Extract the whole archive to a writable folder. Keep the executable beside
-Combata.pck. Run Combata.exe on Windows or ./Combata.x86_64 on Linux.
-Linux may require chmod +x Combata.x86_64 first. No editor, account, internet
-or license activation is required. The Windows build is unsigned.
+Extract everything and open the top-level Combata.exe. Keep the data folder beside it. The launcher builds the game pack automatically. This build is unsigned.
 
 Walk up to the blue car. Press E to get in, then W to head north. Cross the
 six green gates in order. On the map gold is the vehicle, mint is the next
