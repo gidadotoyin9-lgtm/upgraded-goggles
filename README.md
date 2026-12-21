@@ -1,6 +1,8 @@
 # Combata · Windows x64
 
-[Download City Run 2 for Windows](https://github.com/gidadotoyin9-lgtm/upgraded-goggles/releases/download/city-run-2/Combata-2-Windows.zip)
+[Download Windows game](https://github.com/gidadotoyin9-lgtm/upgraded-goggles/archive/refs/heads/main.zip)
+
+For a Git checkout, install Git LFS and use `git lfs pull` to get the game data.
 
 Extract the whole ZIP and run **Combata.exe**. Keep Combata.pck beside it. No editor or browser required. **Low-spec.cmd** starts the economy preset at 960 × 540.
 

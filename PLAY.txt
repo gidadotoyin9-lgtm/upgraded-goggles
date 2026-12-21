@@ -1,0 +1,90 @@
+COMBATA    /    CITY RUN  2
+Godot 4.8 stable • native x86-64 • single player
+
+FIRST DRIVE
+Extract the whole archive to a writable folder. Keep the executable beside
+Combata.pck. Run Combata.exe on Windows or ./Combata.x86_64 on Linux.
+Linux may require chmod +x Combata.x86_64 first. No editor, account, internet
+or license activation is required. The Windows build is unsigned.
+
+Walk up to the blue car. Press E to get in, then W to head north. Cross the
+six green gates in order. On the map gold is the vehicle, mint is the next
+gate, and green dots mark supply caches. You can leave the circuit at any
+time. Stop before exiting, changing vehicle or opening panels.
+
+F2 toggles graphics quality. F11 toggles fullscreen. The Low-spec launcher
+starts at 960 x 540 in economy mode. F2 can switch back to quality.
+If the game launches on the wrong monitor, try windowed mode first.
+
+EXPLORE
+WASD or arrow keys move and steer. Mouse looks around. V changes view.
+Shift sprints, Ctrl crouches, Space jumps. E sits at the bench near spawn.
+Visit the depot east of the car. Face the ladder or stairs at the bottom,
+hold W to ascend and S to reverse. Release to pause. Approach the upper end
+and hold S to come down. Space, Z or F can vault low obstacles. F collects
+health and ammunition. B changes the time by six hours.
+Esc pauses. While paused R restarts the run and X saves and quits.
+
+WHEELS AND FLIGHT
+K opens the workshop. 1–5 select Chiron, motorcycle, Iveco van, Scania
+coach or Little Bird. Enter spawns on a nearby north-south street and
+replaces the active vehicle. W accelerates, S brakes then reverses. A and D
+steer. Space is the handbrake. H cycles headlights. Comma, period and slash
+toggle left, right and hazard signals. I and L open supported engine and
+luggage panels at a stop. Respawn via K to restore vehicle condition.
+In the helicopter allow a moment for the rotor to spin up. Shift lifts,
+C descends, W/S move and A/D turn. Land gently before using E.
+
+PASSENGERS
+On foot, use numbers or scroll to select a seat, E to board and Shift+E
+for the first passenger. Select 1 for the driver. Only the driver controls
+the vehicle. At a stopped Scania, T enters the aisle. Use W/S and the
+mouse, scroll to select a nearby seat, and press E to sit. T stands up
+or leaves the aisle. N invites a free pedestrian within 22 m of the door.
+Wait for boarding. After 30 seconds seated they leave at the next stop.
+
+COMBAT
+J spawns a practice opponent on open ground. P punches, H guards. G toggles
+a recurring armed opponent. Q draws or slings the rifle. Hold the right
+mouse button to aim, left to fire. Release aim and stand still to reload
+with R. F picks up dropped supplies. Losing all health returns you to spawn.
+
+WORKSHOP AND SAVING
+In K use up/down to select a row and left/right to change it. Tab changes
+between vehicle and wardrobe, C cycles shirt colours. S stores the current
+look in the selected slot and L recalls it. A saves and applies changes
+without replacing your current vehicle. Enter saves and spawns. Esc discards.
+To place text, select Decal text, press Space, type, then Enter. D opens the
+drawing surface for car, van and coach. Choose ink with 1–8, drag with the
+left button, then Enter to finish. Ctrl Z / Y undo and redo. Backspace in
+the drawing clears it, or outside it restores the selected factory finish.
+Use the side, position and size fields to place your art.
+M opens the city map and records. F4 on the map enables the local prop
+editor. Choose 1–4, R rotates, left click places in clear space, right click
+removes an addition and Backspace removes the latest. Changes save immediately.
+The local profile stores customizations, placed objects, scores, records
+and medals. Each session starts a fresh run. The file is city-run-2.cfg in
+the Godot user data folder for Combata - City Run.
+
+OPTIONAL GAMEPAD
+Left stick moves, right looks, triggers drive or aim and shoot. A jumps or
+brakes, B interacts, Y draws, X reloads or guards. Shoulder buttons lift
+and descend. Press the right stick to change view. Use the D-pad for the
+garage, supplies, bus aisle and passengers. Keyboard and mouse are needed
+for some functions. Gamepad support has not been hardware tested.
+
+PORT NOTES
+This port uses the supplied bossprogrammer275/combata source at 1e94c57,
+including adapted tuning, geometry, poses, seat maps and the vehicle part
+classification in js/fleet.js. It is an independent Godot implementation.
+The 36-block city and circuit replace the browser test scene. The road model
+uses steering, torque curves, shifting, tyre contact rays and body motion.
+It approximates the original Rapier vehicle simulation. Passenger movement,
+grips, doors, climbing, NPCs, collision shapes and sound are simplified.
+Meshes and decals can clip. Traffic follows fixed routes. Some interiors are
+scenery. The editor adds props only. The browser phone controller, developer
+labs and full map authoring tools are outside this desktop build.
+The Chiron has noncommercial share-alike terms. See CHIRON.txt. See the
+repository attribution file as well. Other third-party assets may have
+additional restrictions. Verify rights before sharing or publishing.
+Godot license and further notices at https://godotengine.org/license/
