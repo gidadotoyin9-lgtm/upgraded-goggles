@@ -1,3 +1,4 @@
+WINDOWS REPOSITORY EDITION    /    Start with Play.cmd to assemble Combata.pck.
 COMBATA    /    CITY RUN  2
 Godot 4.8 stable • native x86-64 • single player
 

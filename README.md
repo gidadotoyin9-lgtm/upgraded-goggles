@@ -2,9 +2,8 @@
 
 [Download Windows game](https://github.com/gidadotoyin9-lgtm/upgraded-goggles/archive/refs/heads/main.zip)
 
-For a Git checkout, install Git LFS and use `git lfs pull` to get the game data.
 
-Extract the whole ZIP and run **Combata.exe**. Keep Combata.pck beside it. No editor or browser required. **Low-spec.cmd** starts the economy preset at 960 × 540.
+Clone the repository or extract the whole ZIP, then double-click **Play.cmd**. The launcher joins the two data files into Combata.pck locally and starts Combata.exe. No Git LFS or extra downloads are required. No editor or browser required. **Low-spec.cmd** starts the economy preset at 960 × 540.
 
 Press E to enter the Chiron, WASD to drive, K for the workshop and Esc for controls. See PLAY.txt and the included notices for details.
 
